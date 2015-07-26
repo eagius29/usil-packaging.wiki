@@ -37,7 +37,7 @@ Ce répertoire contient des fichiers au format XML correspondant :
 ### répertoire `nexus\bin\nexus`
 Ce fichier est le script de démarrage au format _init.d_.
 Ce fichier construit la ligne de commande java à exécuter.
-Ce fichier contient des variables d'environnement ::
+Ce fichier contient des variables d'environnement :
 * NEXUS_HOME qui permet de déterminer le répertoire de _data_
 * RUN_AS_USER
 * PIDDIR répertoire où stocker le fichier pid
@@ -59,5 +59,6 @@ Ce fichier permet en autre de configurer :
 * l'adresse IP
 * le chemin des data de Nexus
 
-Le fichier `logwork-access.xml` permet en autre de configurer :
+### fichier `logwork-access.xml`
+Ce fichier permet en autre de configurer :
 * les chemins des logs de Nexus
